@@ -4,7 +4,7 @@
 - QQ: 993901865
 - 微信：D-xuanmo
 - Email：me@xuanmo.xin
-- Twitter：[Xuanmo](https://twitter.com/Xuanmo_d)
+- Twitter：[Xuanmo](https://twitter.com/Dxuanmo)
 
 ## 摸鱼动态
 
